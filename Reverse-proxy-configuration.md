@@ -1,5 +1,3 @@
-# Reverse proxy example
-
 ### docker-compose.yml
 
 ```
