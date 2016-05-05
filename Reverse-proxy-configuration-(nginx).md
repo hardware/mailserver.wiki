@@ -87,6 +87,17 @@ server {
 
 ***
 
+**/mnt/docker/nginx/conf/proxy-params.conf :**
+
+```
+proxy_set_header        Host                 $host;
+proxy_set_header        X-Real-IP            $remote_addr;
+proxy_set_header        X-Forwarded-For      $proxy_add_x_forwarded_for;
+proxy_set_header        X-Remote-Port        $remote_port;
+proxy_set_header        X-Forwarded-Proto    $scheme;
+proxy_redirect          off;
+```
+
 **/mnt/docker/nginx/conf/ssl_params.conf :**
 
 ```
@@ -107,15 +118,4 @@ add_header Strict-Transport-Security "max-age=31536000"; # Use with caution
 add_header X-Frame-Options SAMEORIGIN;
 add_header X-Content-Type-Options nosniff;
 add_header X-XSS-Protection "1; mode=block";
-```
-
-**/mnt/docker/nginx/conf/proxy-params.conf :**
-
-```
-proxy_set_header        Host                 $host;
-proxy_set_header        X-Real-IP            $remote_addr;
-proxy_set_header        X-Forwarded-For      $proxy_add_x_forwarded_for;
-proxy_set_header        X-Remote-Port        $remote_port;
-proxy_set_header        X-Forwarded-Proto    $scheme;
-proxy_redirect          off;
 ```
