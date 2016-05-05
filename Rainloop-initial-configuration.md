@@ -1,5 +1,3 @@
-# Rainloop initial configuration
-
 To configure rainloop, use admin panel found at : https://webmail.your-domain.tld/?admin
 
 Default login is "**admin**", password is "**12345**".
