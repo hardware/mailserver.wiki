@@ -1,5 +1,3 @@
-# Admin password lost ?
-
 If you have lost your postfixadmin main account password, you can generate a new one like this :
 
 Get salted-hash :
