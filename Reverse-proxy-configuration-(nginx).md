@@ -21,8 +21,6 @@ nginx:
 
 ### Virtuals hosts
 
-***
-
 **/mnt/docker/nginx/sites-enabled/postfixadmin.conf :**
 
 ```
@@ -84,8 +82,6 @@ server {
 ```
 
 ### Params
-
-***
 
 **/mnt/docker/nginx/conf/proxy-params.conf :**
 
