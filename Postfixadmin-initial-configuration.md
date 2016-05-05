@@ -1,5 +1,3 @@
-# Postfixadmin initial configuration
-
 1. Go to the setup page : https://postfixadmin.your-domain.tld/setup.php
 
 2. Create admin account
