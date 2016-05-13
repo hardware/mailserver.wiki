@@ -1,8 +1,8 @@
-1. Go to the setup page : https://postfixadmin.your-domain.tld/setup.php
+1 - Go to the setup page : https://postfixadmin.your-domain.tld/setup.php
 
-2. Create admin account
+2 - Create admin account
 
-3. Set the setup hash 
+3 - Set the setup hash 
 
 ```
 docker exec -ti postfixadmin sh setup
@@ -11,9 +11,9 @@ docker exec -ti postfixadmin sh setup
 Setup done.
 ```
 
-4. Go to the login page : https://postfixadmin.your-domain.tld/
+4 - Go to the login page : https://postfixadmin.your-domain.tld/
 
-5. You can now create your domains, mailboxes, alias...etc :smiley: 
+5 - You can now create your domains, mailboxes, alias...etc :smiley: 
 
 ![](http://i.imgur.com/4B7UMKi.png)
 
