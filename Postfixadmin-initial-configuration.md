@@ -15,3 +15,8 @@ Setup done.
 
 5. You can now create your domains, mailboxes, alias...etc :smiley: 
 
+![](http://i.imgur.com/4B7UMKi.png)
+
+![](http://i.imgur.com/Jhoy5On.png)
+
+![](http://i.imgur.com/J8j3uos.png)
