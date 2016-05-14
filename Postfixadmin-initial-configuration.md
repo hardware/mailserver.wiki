@@ -5,7 +5,7 @@
 3 - Set the setup hash 
 
 ```
-docker exec -ti postfixadmin sh setup
+docker exec -ti postfixadmin setup
 
 > Postfixadmin setup hash : ffdeb741c58db70d060ddb170af4623a:54e0ac9a55d69c5e53d214c7ad7f1e3df40a3caa
 Setup done.
