@@ -18,5 +18,3 @@ Setup done.
 ![](http://i.imgur.com/4B7UMKi.png)
 
 ![](http://i.imgur.com/Jhoy5On.png)
-
-![](http://i.imgur.com/J8j3uos.png)
