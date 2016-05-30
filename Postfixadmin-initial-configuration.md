@@ -1,4 +1,4 @@
-1 - Go to the setup page : https://postfixadmin.your-domain.tld/setup.php
+1 - Go to the setup page : https://postfixadmin.your-domain.tld/setup.php (don't forget to add A/CNAME record in your DNS zone).
 
 2 - Create admin account
 
