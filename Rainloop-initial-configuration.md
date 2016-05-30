@@ -1,5 +1,7 @@
 To configure rainloop, use admin panel found at : https://webmail.your-domain.tld/?admin
 
+:bulb: Don't forget to add a new A/CNAME record in your DNS zone.
+
 Default login is "**admin**", password is "**12345**".
 
 You must add and configure your domains in your admin panel like this :
