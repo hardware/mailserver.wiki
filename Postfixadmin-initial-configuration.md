@@ -2,7 +2,7 @@
 
 :bulb: Don't forget to add a new A/CNAME record in your DNS zone.
 
-2 - Create admin account
+2 - Define setup password
 
 3 - Set the setup hash 
 
@@ -13,9 +13,11 @@ docker exec -ti postfixadmin setup
 Setup done.
 ```
 
-4 - Go to the login page : https://postfixadmin.your-domain.tld/
+4 - Create admin account
 
-5 - You can now create your domains, mailboxes, alias...etc :smiley: 
+5 - Go to the login page : https://postfixadmin.your-domain.tld/
+
+6 - You can now create your domains, mailboxes, alias...etc :smiley: 
 
 ![](http://i.imgur.com/4B7UMKi.png)
 
