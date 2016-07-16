@@ -2,7 +2,7 @@ If you have lost your postfixadmin main account password, you can generate a new
 
 Get salted-hash :
 ```
-doveadm pw -s SHA512-CRYPT -p YOUR_NEW_PASSWORD | sed 's/{SHA512-CRYPT}//'
+doveadm pw -s SHA512-CRYPT -p YOUR_NEW_PASSWORD
 ```
 
 And edit database :
