@@ -12,7 +12,7 @@ docker exec -it mariadb bash
 # mysql -u root -p
 
 mysql> use postfix;
-mysql> UPDATE admin SET password = 'HASH' WHERE username = 'user@domain.tld';
+mysql> UPDATE admin SET password = '{SHA512-CRYPT}HASH' WHERE username = 'user@domain.tld';
 
 Query OK, 1 row affected (0.00 sec)
 Rows matched: 1  Changed: 1  Warnings: 0
