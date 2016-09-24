@@ -42,7 +42,7 @@ server {
   include /conf.d/headers.conf;
 
   location / {
-    proxy_pass http://postfixadmin;
+    proxy_pass http://postfixadmin:8888;
     include /conf.d/proxy-params.conf;
   }
 
@@ -72,7 +72,7 @@ server {
   include /conf.d/headers.conf;
 
   location / {
-    proxy_pass http://rainloop;
+    proxy_pass http://rainloop:8888;
     include /conf.d/proxy-params.conf;
   }
 
