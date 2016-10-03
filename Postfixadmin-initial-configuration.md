@@ -1,4 +1,4 @@
-1 - Go to the setup page : https://postfixadmin.your-domain.tld/setup.php
+1 - Go to the setup page : https://postfixadmin.domain.tld/setup.php
 
 :bulb: Don't forget to add a new A/CNAME record in your DNS zone.
 
