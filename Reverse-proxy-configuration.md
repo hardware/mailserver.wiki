@@ -100,8 +100,8 @@ ssl_ciphers "ECDHE-RSA-CHACHA20-POLY1305:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-A
 ssl_prefer_server_ciphers on;
 ssl_ecdh_curve secp384r1;
 
-ssl_session_cache shared:SSL:10m;
-ssl_session_timeout 5m;
+ssl_session_cache shared:SSL:20m;
+ssl_session_timeout 15m;
 ssl_session_tickets off;
 ```
 
