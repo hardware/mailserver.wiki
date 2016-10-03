@@ -35,8 +35,8 @@ server {
   listen 4430 ssl http2;
   server_name postfixadmin.domain.tld;
 
-  ssl_certificate /certs/domain.tld.crt;
-  ssl_certificate_key /certs/domain.tld.key;
+  ssl_certificate /certs/live/mail.domain.tld/fullchain.pem;
+  ssl_certificate_key /certs/live/mail.domain.tld/privkey.pem;
 
   include /conf.d/ssl_params.conf;
   include /conf.d/headers.conf;
@@ -65,8 +65,8 @@ server {
   listen 4430 ssl http2;
   server_name webmail.domain.tld;
 
-  ssl_certificate /certs/domain.tld.crt;
-  ssl_certificate_key /certs/domain.tld.key;
+  ssl_certificate /certs/live/mail.domain.tld/fullchain.pem;
+  ssl_certificate_key /certs/live/mail.domain.tld/privkey.pem;
 
   include /conf.d/ssl_params.conf;
   include /conf.d/headers.conf;
@@ -108,7 +108,7 @@ ssl_session_tickets off;
 **/mnt/docker/nginx/conf/headers.conf :**
 
 ```
-add_header Strict-Transport-Security "max-age=31536000"; # Use with caution
+# add_header Strict-Transport-Security "max-age=31536000"; # Use with caution
 add_header X-Frame-Options SAMEORIGIN;
 add_header X-Content-Type-Options nosniff;
 add_header X-XSS-Protection "1; mode=block";
