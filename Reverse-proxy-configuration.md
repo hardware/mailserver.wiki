@@ -2,7 +2,7 @@
 
 ```
 nginx:
-  image: wonderfall/nginx
+  image: wonderfall/boring-nginx
   container_name: nginx
   links:
     - postfixadmin:postfixadmin
