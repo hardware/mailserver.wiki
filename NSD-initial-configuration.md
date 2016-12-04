@@ -73,3 +73,8 @@ Check your zone and nsd configuration :
 cd /mnt/docker/nsd
 docker run --rm -v `pwd`/zones:/zones -ti hardware/nsd-dnssec nsd-checkzone domain.tld /zones/db.domain.tld
 docker run --rm -v `pwd`/conf:/etc/nsd -ti hardware/nsd-dnssec nsd-checkconf /etc/nsd/nsd.conf
+```
+
+## DNSSEC configuration :
+
+Look at readme : https://github.com/hardware/nsd-dnssec
