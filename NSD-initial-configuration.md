@@ -1,3 +1,5 @@
+## Setup :
+
 Put your dns zone file in /mnt/docker/nsd/zones/db.domain.tld
 
 Example :
