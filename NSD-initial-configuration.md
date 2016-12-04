@@ -1,6 +1,6 @@
 ## Setup :
 
-Put your dns zone file in /mnt/docker/nsd/zones/db.domain.tld
+Put your dns zone file in `/mnt/docker/nsd/zones/db.domain.tld`
 
 Example :
 
@@ -45,7 +45,7 @@ _dmarc              IN                TXT                  "v=DMARC1; p=reject; 
 ...
 ```
 
-Put nsd config in /mnt/docker/nsd/conf/nsd.conf
+Put nsd config in `/mnt/docker/nsd/conf/nsd.conf` : 
 
 Example :
 
@@ -77,6 +77,12 @@ docker run --rm -v `pwd`/zones:/zones -ti hardware/nsd-dnssec nsd-checkzone doma
 docker run --rm -v `pwd`/conf:/etc/nsd -ti hardware/nsd-dnssec nsd-checkconf /etc/nsd/nsd.conf
 ```
 
+Run !
+
+```
+docker-compose up -d nsd
+```
+
 ## DNSSEC configuration :
 
-Look at readme : https://github.com/hardware/nsd-dnssec
+Look at : https://github.com/hardware/nsd-dnssec
