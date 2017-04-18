@@ -2,7 +2,7 @@
 
 :bulb: Don't forget to add a new A/CNAME record in your DNS zone.
 
-2 - Define setup password
+2 - Define the setup password
 
 3 - Set the setup hash 
 
