@@ -19,7 +19,7 @@ nginx:
 
 ## Virtuals hosts
 
-### Postfixadmin
+### Postfixadmin
 
 ```
 docker exec -ti nginx ngxproxy
