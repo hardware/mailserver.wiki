@@ -1,4 +1,4 @@
-### docker-compose.yml
+## docker-compose.yml
 
 ```
 nginx:
@@ -17,9 +17,9 @@ nginx:
     - /mnt/docker/nginx/certs:/certs
 ```
 
-### Virtuals hosts
+## Virtuals hosts
 
-#### Postfixadmin
+### Postfixadmin
 
 ```
 docker exec -ti nginx ngxproxy
@@ -44,7 +44,7 @@ Reload nginx now? [y/n]: y
 nginx successfully reloaded.
 ```
 
-#### Rainloop
+### Rainloop
 
 ```
 docker exec -ti nginx ngxproxy
