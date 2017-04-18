@@ -9,7 +9,13 @@ Then add retrieval settings in postfixadmin like this :
 
 ![](https://i.imgur.com/I1j91jq.png)
 
-Due to implementation of fetchmail mechanism in this docker image, polling interval has been set to **10 minutes**, you can't change it.
+You can change the fetchmail polling interval with `FETCHMAIL_INTERVAL` (in minutes) :
+
+```
+environment:
+  - ENABLE_FETCHMAIL=true
+  - FETCHMAIL_INTERVAL=5
+```
 
 
 
