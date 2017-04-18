@@ -49,7 +49,7 @@ Put nsd config in `/mnt/docker/nsd/conf/nsd.conf` :
 
 Example :
 
-```
+```yaml
 server:
   server-count: 1
   ip4-only: yes
