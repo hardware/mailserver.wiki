@@ -1,4 +1,4 @@
-## Setup :
+## Setup :
 
 Put your dns zone file in `/mnt/docker/nsd/zones/db.domain.tld`
 
@@ -83,6 +83,6 @@ Run !
 docker-compose up -d nsd
 ```
 
-## DNSSEC configuration :
+## DNSSEC configuration :
 
 Look at : https://github.com/hardware/nsd-dnssec
