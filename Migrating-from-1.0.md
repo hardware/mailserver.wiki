@@ -1,0 +1,124 @@
+### WORK IN PROGRESS
+
+## Migrating from 1.0 to 1.1
+
+### Backup your mail volume (e.g. /mnt/docker/mail)
+   
+```
+docker-compose stop mailserver
+tar --xattrs -czpPf backup.tar.gz /mnt/docker/mail
+```
+
+If a serious problem occurs during update process, you can restore your data with the following command :
+
+```
+tar --xattrs --numeric-owner -xpPzf backup.tar.gz
+```
+
+### Backup your docker-compose.yml
+   
+```
+cp docker-compose.yml docker-compose.yml.bak
+```
+
+### Pull the latest image from docker hub
+
+```
+docker pull hardware/mailserver:1.1-beta
+```
+
+### Update your docker-compose.yml :
+
+```
+mailserver:
+    image: hardware/mailserver:1.1-beta
+    container_name: mailserver
+    domainname: domain.tld
+    hostname: mail
+    ports:
+      - "25:25"
+      - "143:143"
+      - "587:587"
+      - "993:993"
+      - "4190:4190"
+    environment:
+      - DBPASS=xxxxxxx
+      - RSPAMD_PASSWORD=xxxxxxx        # <- New required variable
+    volumes:
+      - /mnt/docker/mail:/var/mail
+    depends_on:
+      - mariadb
+      - redis                          # <- New dependency
+	
+redis:		
+    image: redis:3.2-alpine		
+    container_name: redis		
+    command: redis-server --appendonly yes			
+    volumes:
+      - /mnt/docker/redis/db:/data
+
+nginx:
+    depends_on:
+      - mailserver    # <- New dependency
+      - postfixadmin
+      - rainloop
+
+# Unchanged docker images :
+
+postfixadmin
+rainloop
+nsd
+mariadb
+```
+
+**New environment variables**
+
+| Variable | Description | Type | Default value |
+| -------- | ----------- | ---- | ------------- |
+| **REDIS_HOST** | Redis instance ip/hostname | *optional*  | redis
+| **REDIS_PORT** | Redis instance port | *optional*  | 6379
+| **REDIS_PASS** | Redis database password | *optional* | null
+| **REDIS_NUMB** | Redis database number | *optional* | 0
+| **RSPAMD_PASSWORD** | Rspamd WebUI and controller password | **required** | null
+| **DISABLE_SIGNING** | Disable DKIM/ARC signing | *optional* | false
+| **DISABLE_GREYLISTING** | Disable greylisting policy | *optional* | false
+| **DISABLE_RATELIMITING** | Disable ratelimiting policy | *optional* | false
+
+**Removed environment variables**
+
+| Variable | Description | Type | Default value |
+| -------- | ----------- | ---- | ------------- |
+| **DISABLE_SPAMASSASSIN** | Disable SPAM checking | *optional* | false
+| **GREYLISTING** | Enable greylisting policy server | *optional* | off
+
+**Removed volumes**
+
+- **/etc/opendkim/keys**
+
+### Add a new nginx vhost
+
+:bulb: Don't forget to add a new A/CNAME record in your DNS zone.
+
+```
+docker exec -ti nginx ngxproxy
+
+Welcome to ngxproxy utility.
+We're about to create a new virtual host (AKA server block).
+
+Name: rspamd
+Domain: spam.domain.tld
+Webroot (default is /): 
+Container: mailserver
+Port (default is 80): 11334
+HTTPS [y/n]: y
+Certificate path: /certs/live/mail.domain.tld/fullchain.pem
+Certificate key path: /certs/live/mail.domain.tld/privkey.pem
+Secure headers [y/n]: y
+Enable HSTS header ? [y/n]: n # Use with caution
+Max body size in MB (integer/null): null
+
+Done! rspamd.conf has been generated.
+Reload nginx now? [y/n]: y
+nginx successfully reloaded.
+```
+
