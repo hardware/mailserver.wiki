@@ -95,6 +95,12 @@ mariadb
 
 - **/etc/opendkim/keys**
 
+### Start !
+
+```
+docker-compose up -d
+```
+
 ### Add a new nginx vhost
 
 :bulb: Don't forget to add a new A/CNAME record in your DNS zone.
@@ -122,3 +128,4 @@ Reload nginx now? [y/n]: y
 nginx successfully reloaded.
 ```
 
+Then try to access to Rspamd WebUI : https://spam.domain.tld 
