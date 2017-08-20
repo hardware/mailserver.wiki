@@ -101,7 +101,7 @@ mariadb
 docker-compose up -d
 ```
 
-### Add a new nginx vhost
+### Rspamd WebUI : add a new nginx virtual host
 
 :bulb: Don't forget to add a new A/CNAME record in your DNS zone.
 
@@ -129,3 +129,5 @@ nginx successfully reloaded.
 ```
 
 Then try to access to Rspamd WebUI with this URL : https://spam.domain.tld 
+
+![](http://i.imgur.com/HIZ5O5X.png)
