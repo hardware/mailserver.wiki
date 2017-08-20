@@ -1,6 +1,12 @@
-### WORK IN PROGRESS
-
 ## Migrating from 1.0 to 1.1
+
+Please read [this issue](https://github.com/hardware/mailserver/issues/122) before to acknowledge all the changes between this two versions.
+
+### Backup your docker-compose.yml
+   
+```
+cp docker-compose.yml docker-compose.yml.bak
+```
 
 ### Backup your mail volume (e.g. /mnt/docker/mail)
    
@@ -13,12 +19,6 @@ If a serious problem occurs during update process, you can restore your data wit
 
 ```
 tar --xattrs --numeric-owner -xpPzf backup.tar.gz
-```
-
-### Backup your docker-compose.yml
-   
-```
-cp docker-compose.yml docker-compose.yml.bak
 ```
 
 ### Pull the latest image from docker hub
@@ -63,7 +63,7 @@ nginx:
       - postfixadmin
       - rainloop
 
-# Unchanged docker images :
+# Unchanged docker containers :
 
 postfixadmin
 rainloop
@@ -128,4 +128,4 @@ Reload nginx now? [y/n]: y
 nginx successfully reloaded.
 ```
 
-Then try to access to Rspamd WebUI : https://spam.domain.tld 
+Then try to access to Rspamd WebUI with this URL : https://spam.domain.tld 
