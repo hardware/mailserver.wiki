@@ -134,6 +134,23 @@ Reload nginx now? [y/n]: y
 nginx successfully reloaded.
 ```
 
+And request a new Let's Encrypt certificate with xataz/letsencrypt or cerbot :
+
+```
+docker run -it --rm \
+  -v /mnt/docker/nginx/certs:/etc/letsencrypt \
+  -p 80:80 -p 443:443 \
+  xataz/letsencrypt \
+    certonly --standalone \
+    --rsa-key-size 4096 \
+    --agree-tos \
+    -m contact@domain.tld \
+    -d mail.domain.tld \
+    -d webmail.domain.tld \
+    -d postfixadmin.domain.tld \
+    -d spam.domain.tld
+```
+
 Then try to access to Rspamd WebUI with this URL : https://spam.domain.tld 
 
 ![](http://i.imgur.com/HIZ5O5X.png)
