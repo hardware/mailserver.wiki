@@ -30,6 +30,8 @@ docker pull hardware/mailserver:1.1-beta
 ### Update your docker-compose.yml :
 
 ```
+version: '2.1'  # <- New docker-compose file version
+
 mailserver:
     image: hardware/mailserver:1.1-beta
     container_name: mailserver
