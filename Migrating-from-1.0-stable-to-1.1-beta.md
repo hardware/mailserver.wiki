@@ -134,7 +134,7 @@ Reload nginx now? [y/n]: y
 nginx successfully reloaded.
 ```
 
-And request a new Let's Encrypt certificate with xataz/letsencrypt or cerbot :
+And request a new Let's Encrypt certificate with xataz/letsencrypt or cerbot to add `spam.domain.tld` subdomain :
 
 ```
 docker run -it --rm \
