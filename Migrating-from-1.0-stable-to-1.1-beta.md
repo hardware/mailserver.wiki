@@ -99,6 +99,8 @@ mariadb
 
 - **/etc/opendkim/keys**
 
+:information_source: All DKIM keys are automatically moved to the new location (/var/mail/dkim/domain.tld).
+
 ### Start !
 
 ```
