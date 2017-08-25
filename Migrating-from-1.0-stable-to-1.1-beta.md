@@ -159,7 +159,6 @@ Then try to access to Rspamd WebUI with this URL : https://spam.domain.tld
 
 ![](http://i.imgur.com/HIZ5O5X.png)
 
-It's already done, easy no ? ;-) 
-Feel free to give your feedback, improve this new version and make suggestions.
+:tada: It's already done, easy no ? ;-) 
 
-Have a wonderfull day with your new mail server :)
+Feel free to give your feedback, improve this new version and make suggestions. And have a wonderfull day with your new mail server :)
