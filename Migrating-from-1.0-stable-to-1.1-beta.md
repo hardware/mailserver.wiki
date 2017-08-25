@@ -88,6 +88,7 @@ mariadb
 | **DISABLE_SIGNING** | Disable DKIM/ARC signing | *optional* | false
 | **DISABLE_GREYLISTING** | Disable greylisting policy | *optional* | false
 | **DISABLE_RATELIMITING** | Disable ratelimiting policy | *optional* | false
+| **ENABLE_ENCRYPTION** | Enable automatic GPG encryption | *optional* | false
 
 **Removed environment variables**
 
