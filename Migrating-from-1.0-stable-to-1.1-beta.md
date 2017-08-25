@@ -103,7 +103,7 @@ mariadb
 
 :information_source: All DKIM keys are automatically moved to the new location (/var/mail/dkim/domain.tld).
 
-### Start !
+### Clean previous container and start the new one
 
 ```
 docker-compose stop mailserver
