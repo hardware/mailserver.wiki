@@ -25,7 +25,7 @@ tar --xattrs --numeric-owner -xpPzf backup.tar.gz
 docker pull hardware/mailserver:1.1-beta
 ```
 
-### Update your docker-compose.yml :
+### Update your docker-compose.yml
 
 ```
 version: '2.1'  # <- New docker-compose file version
