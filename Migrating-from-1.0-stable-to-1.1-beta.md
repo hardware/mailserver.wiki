@@ -106,6 +106,8 @@ mariadb
 ### Start !
 
 ```
+docker-compose stop mailserver
+docker-compose rm mailserver
 docker-compose up -d
 ```
 
