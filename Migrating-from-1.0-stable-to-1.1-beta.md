@@ -1,5 +1,3 @@
-## Migrating from 1.0-stable to 1.1-beta
-
 Please read [this issue](https://github.com/hardware/mailserver/issues/122) before to acknowledge all the changes between this two versions.
 
 ### Backup your docker-compose.yml
