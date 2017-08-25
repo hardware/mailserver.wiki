@@ -2,26 +2,26 @@ Please read [this page](https://github.com/hardware/mailserver/issues/122) befor
 
 ### Backup your docker-compose.yml
    
-```
+```bash
 cp docker-compose.yml docker-compose.yml.bak
 ```
 
 ### Backup your mail volume (e.g. /mnt/docker/mail)
    
-```
+```bash
 docker-compose stop mailserver
 tar --xattrs -czpPf backup.tar.gz /mnt/docker/mail
 ```
 
 If a serious problem occurs during update process, you can restore your data with the following command :
 
-```
+```bash
 tar --xattrs --numeric-owner -xpPzf backup.tar.gz
 ```
 
 ### Pull the latest image from docker hub
 
-```
+```bash
 docker pull hardware/mailserver:1.1-beta
 ```
 
@@ -50,7 +50,7 @@ mailserver:
     depends_on:
       - mariadb
       - redis                          # <- New dependency
-	
+
 redis:		
     image: redis:3.2-alpine		
     container_name: redis		
@@ -66,12 +66,7 @@ nginx:
       - postfixadmin
       - rainloop
 
-# Unchanged docker containers :
-
-postfixadmin
-rainloop
-nsd
-mariadb
+# Unchanged docker containers : postfixadmin, rainloop, nsd, mariadb
 ```
 
 **New environment variables**
@@ -103,7 +98,7 @@ mariadb
 
 ### Clean previous container and start the new one
 
-```
+```bash
 docker-compose stop mailserver
 docker-compose rm mailserver
 docker-compose up -d
@@ -113,7 +108,7 @@ docker-compose up -d
 
 :bulb: Don't forget to add a new A/CNAME record in your DNS zone.
 
-```
+```bash
 docker exec -ti nginx ngxproxy
 
 Welcome to ngxproxy utility.
@@ -138,7 +133,7 @@ nginx successfully reloaded.
 
 And request a new Let's Encrypt certificate with xataz/letsencrypt or cerbot to add `spam.domain.tld` subdomain :
 
-```
+```bash
 docker run -it --rm \
   -v /mnt/docker/nginx/certs:/etc/letsencrypt \
   -p 80:80 -p 443:443 \
