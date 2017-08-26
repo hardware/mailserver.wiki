@@ -19,7 +19,7 @@ If a serious problem occurs during update process, you can restore your data wit
 tar --xattrs --numeric-owner -xpPzf backup.tar.gz
 ```
 
-### Pull the latest image from docker hub
+### Pull the latest stable image from docker hub
 
 ```bash
 docker pull hardware/mailserver:1.1-stable
