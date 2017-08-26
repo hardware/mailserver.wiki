@@ -113,7 +113,7 @@ docker-compose up -d
 
 :bulb: Don't forget to add a new A/CNAME record in your DNS zone.
 
-```bash
+```
 docker exec -ti nginx ngxproxy
 
 Welcome to ngxproxy utility.
