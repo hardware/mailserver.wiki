@@ -22,7 +22,7 @@ tar --xattrs --numeric-owner -xpPzf backup.tar.gz
 ### Pull the latest image from docker hub
 
 ```bash
-docker pull hardware/mailserver:1.1-beta
+docker pull hardware/mailserver:1.1-stable
 ```
 
 ### Update your docker-compose.yml
@@ -31,7 +31,7 @@ docker pull hardware/mailserver:1.1-beta
 version: '2.1'  # <- New docker-compose file version
 
 mailserver:
-    image: hardware/mailserver:1.1-beta
+    image: hardware/mailserver:1.1-stable
     container_name: mailserver
     domainname: domain.tld
     hostname: mail
