@@ -46,7 +46,7 @@ mailserver:
       - "587:587"
       - "993:993"
       - "4190:4190"
-      # - "11334:11334"                #  <- New port, not needed if the                         
+    # - "11334:11334"                  #  <- New port, not needed if the                         
     environment:                       #     webserver is on the same host
       - DBPASS=xxxxxxx
       - RSPAMD_PASSWORD=xxxxxxx        # <- New required variable
