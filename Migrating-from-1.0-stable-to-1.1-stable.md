@@ -33,7 +33,7 @@ docker build -t hardware/mailserver https://github.com/hardware/mailserver.git#v
 ### Update your docker-compose.yml
 
 ```yml
-version: '2.1'  # <- New docker-compose file version
+version: '2.1'                         # <- New docker-compose file version
 
 mailserver:
     image: hardware/mailserver:1.1-stable
@@ -46,8 +46,8 @@ mailserver:
       - "587:587"
       - "993:993"
       - "4190:4190"
-      # - "11334:11334"                  <- New port, not needed if the webserver is on the same host
-    environment:
+      # - "11334:11334"                #  <- New port, not needed if the                         
+    environment:                       #     webserver is on the same host
       - DBPASS=xxxxxxx
       - RSPAMD_PASSWORD=xxxxxxx        # <- New required variable
     volumes:
