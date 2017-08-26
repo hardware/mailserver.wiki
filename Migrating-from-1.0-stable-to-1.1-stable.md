@@ -67,7 +67,7 @@ redis:
 
 nginx:
     depends_on:
-      - mailserver    # <- New dependency
+      - mailserver                     # <- New dependency
       - postfixadmin
       - rainloop
 
