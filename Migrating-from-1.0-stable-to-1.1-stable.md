@@ -19,10 +19,15 @@ If a serious problem occurs during update process, you can restore your data wit
 tar --xattrs --numeric-owner -xpPzf backup.tar.gz
 ```
 
-### Pull the latest stable image from docker hub
+### Pull the latest image
 
 ```bash
-docker pull hardware/mailserver:1.1-stable
+# Pull from hub.docker.com
+docker pull hardware/mailserver:1.1-stable # Get the stable version (v1.1-stable branch)
+docker pull hardware/mailserver:1.1-latest # Get the latest version (master branch)
+
+# or build it manually
+docker build -t hardware/mailserver https://github.com/hardware/mailserver.git#v1.1-stable
 ```
 
 ### Update your docker-compose.yml
