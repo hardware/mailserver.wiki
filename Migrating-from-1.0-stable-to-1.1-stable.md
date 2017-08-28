@@ -59,9 +59,7 @@ mailserver:
 redis:		
     image: redis:3.2-alpine		
     container_name: redis		
-    command: redis-server --appendonly yes
-    sysctls:
-      - net.core.somaxconn=1024			
+    command: redis-server --appendonly yes		
     volumes:
       - /mnt/docker/redis/db:/data
 
