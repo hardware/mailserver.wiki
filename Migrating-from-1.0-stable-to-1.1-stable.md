@@ -85,6 +85,7 @@ nginx:
 | **DISABLE_GREYLISTING** | Disable greylisting policy | *optional* | false
 | **DISABLE_RATELIMITING** | Disable ratelimiting policy | *optional* | false
 | **ENABLE_ENCRYPTION** | Enable automatic GPG encryption | *optional* | false
+| **PASSWORD_SCHEME** | Passwords encryption scheme | *optional* | `SHA512-CRYPT`
 
 **Removed environment variables**
 
