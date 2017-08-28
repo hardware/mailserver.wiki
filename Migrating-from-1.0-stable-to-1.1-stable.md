@@ -161,9 +161,6 @@ Then try to access to Rspamd WebUI with this URL : https://spam.domain.tld
 
 ### Known issues
 
-* Certificate issues and TLS library problems in rare cases for some people. I can't reproduce this right now but i am working on it, maybe it's related to Debian Stretch and OpenSSL version. Any help to resolve this would be great.
-  * `SSL routines:ssl3_read_bytes:sslv3 alert certificate unknown`
-  * `SSL routines:ssl3_get_record:wrong version number`
 * Rspamd WebUI stats counters can be reset randomly when the container is restarted.
 
 Feel free to give your feedback, improve this new version and make suggestions. And have a wonderfull day with your new mail server :)
