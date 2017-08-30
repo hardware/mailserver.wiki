@@ -33,10 +33,10 @@ docker build -t hardware/mailserver https://github.com/hardware/mailserver.git#v
 ### Update your docker-compose.yml
 
 ```yml
-version: '2.1'                         # <- New docker-compose file version
+version: '2.1'                             # <- New docker-compose file version
 
 mailserver:
-    image: hardware/mailserver:1.1-stable
+    image: hardware/mailserver:1.1-stable  # <- New tag
     container_name: mailserver
     domainname: domain.tld
     hostname: mail
@@ -46,15 +46,15 @@ mailserver:
       - "587:587"
       - "993:993"
       - "4190:4190"
-    # - "11334:11334"                  # <- New port, not needed if the                         
-    environment:                       #     webserver is on the same host
+    # - "11334:11334"                      # <- New port, not needed if the                         
+    environment:                           #     webserver is on the same host
       - DBPASS=xxxxxxx
-      - RSPAMD_PASSWORD=xxxxxxx        # <- New required variable
+      - RSPAMD_PASSWORD=xxxxxxx            # <- New required variable
     volumes:
       - /mnt/docker/mail:/var/mail
     depends_on:
       - mariadb
-      - redis                          # <- New dependency
+      - redis                              # <- New dependency
 
 redis:		
     image: redis:3.2-alpine		
@@ -65,7 +65,7 @@ redis:
 
 nginx:
     depends_on:
-      - mailserver                     # <- New dependency
+      - mailserver                         # <- New dependency
       - postfixadmin
       - rainloop
 
@@ -138,6 +138,8 @@ nginx successfully reloaded.
 And request a new Let's Encrypt certificate with xataz/letsencrypt or cerbot to add `spam.domain.tld` subdomain :
 
 ```bash
+docker-compose nginx stop
+
 docker run -it --rm \
   -v /mnt/docker/nginx/certs:/etc/letsencrypt \
   -p 80:80 -p 443:443 \
@@ -150,6 +152,8 @@ docker run -it --rm \
     -d webmail.domain.tld \
     -d postfixadmin.domain.tld \
     -d spam.domain.tld
+
+docker-compose up -d
 ```
 
 Then try to access to Rspamd WebUI with this URL : https://spam.domain.tld 
