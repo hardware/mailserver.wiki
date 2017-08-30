@@ -47,7 +47,7 @@ mailserver:
       - "993:993"
       - "4190:4190"
     # - "11334:11334"                      # <- New port, not needed if the                         
-    environment:                           #     webserver is on the same host
+    environment:                           #    webserver is on the same host
       - DBPASS=xxxxxxx
       - RSPAMD_PASSWORD=xxxxxxx            # <- New required variable
     volumes:
