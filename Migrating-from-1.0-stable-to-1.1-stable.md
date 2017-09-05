@@ -164,6 +164,6 @@ Then try to access to Rspamd WebUI with this URL : https://spam.domain.tld
 
 ### Known issues
 
-* Rspamd WebUI stats counters can be reset randomly when the container is restarted.
+* Rspamd WebUI stats counters can be reset randomly when the container is restarted https://github.com/vstakhov/rspamd/issues/1823
 
 Feel free to give your feedback, improve this new version and make suggestions. And have a wonderfull day with your new mail server :)
