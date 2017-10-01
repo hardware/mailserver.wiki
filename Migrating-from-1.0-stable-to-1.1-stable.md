@@ -84,6 +84,8 @@ nginx:
 | **DISABLE_SIGNING** | Disable DKIM/ARC signing | *optional* | false
 | **DISABLE_GREYLISTING** | Disable greylisting policy | *optional* | false
 | **DISABLE_RATELIMITING** | Disable ratelimiting policy | *optional* | false
+| **DISABLE_RSPAMD_MODULE** | List of disabled modules separated by commas | *optional* | null
+| **DISABLE_DNS_RESOLVER** | Disable the local DNS resolver | *optional* | false
 | **ENABLE_ENCRYPTION** | Enable automatic GPG encryption | *optional* | false
 | **PASSWORD_SCHEME** | Passwords encryption scheme | *optional* | `SHA512-CRYPT`
 
