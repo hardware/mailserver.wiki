@@ -1,1 +1,0 @@
-See this issue to have an example with rancher platform : https://github.com/hardware/mailserver/issues/83
