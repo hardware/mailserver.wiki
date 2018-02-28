@@ -13,7 +13,7 @@ docker exec -ti postfixadmin setup
 Setup done.
 ```
 
-4 - Create admin account
+4 - Create your admin account
 
 5 - Go to the login page : https://postfixadmin.your-domain.tld/
 
