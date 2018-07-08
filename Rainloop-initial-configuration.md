@@ -16,3 +16,20 @@ You must add and configure your domains in your admin panel like this :
 
 ### Users whitelist :
 ![](http://i.imgur.com/8Y0ppLb.png)
+
+## Troubleshooting
+
+```bash
+# docker logs -f rainloop
+
+nginx: [alert] could not open error log file: open() "/var/lib/nginx/logs/error.log" failed (13: Permission denied)
+```
+
+This issue can append with some specific file systems. If that happens, use `nginx` user inside the container :
+
+```
+rainloop:
+  environment:
+    - UID=nginx
+    - GID=nginx
+```
