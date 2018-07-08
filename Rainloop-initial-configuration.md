@@ -27,7 +27,7 @@ nginx: [alert] could not open error log file: open() "/var/lib/nginx/logs/error.
 
 This issue can append with some specific file systems. If that happens, use `nginx` user inside the container :
 
-```
+```yml
 rainloop:
   environment:
     - UID=nginx
