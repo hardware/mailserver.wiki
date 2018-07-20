@@ -36,3 +36,7 @@ To allow users to sign in to their account, switch `AutocreateMailAccountOnNewUs
     "bool"
 ],
 ```
+
+## Official documentation
+
+https://afterlogic.com/docs/webmail-lite-8
