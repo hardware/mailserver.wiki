@@ -37,6 +37,19 @@ To allow users to sign in to their account, switch `AutocreateMailAccountOnNewUs
 ],
 ```
 
+## Default page
+
+By default, the contact page is displayed after log in, to change this behavior, edit `CoreWebclient.config.json` : 
+
+```json
+# /mnt/docker/afterlogic-webmail-lite/settings/modules/CoreWebclient.config.json
+
+"EntryModule": [
+  "mail",
+  "string"
+]
+```
+
 ## Official documentation
 
 https://afterlogic.com/docs/webmail-lite-8
