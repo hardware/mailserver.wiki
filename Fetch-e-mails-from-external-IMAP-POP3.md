@@ -17,7 +17,9 @@ environment:
   - FETCHMAIL_INTERVAL=5
 ```
 
-A dedicated port (10025) is available with less restrictions for delivery. Use `FETCHMAIL_EXTRA_OPTIONS` with postfixadmin docker image for that purpose. Example :
+A dedicated port (10025) is available with less restrictions for delivery. Use `FETCHMAIL_EXTRA_OPTIONS` with postfixadmin docker image for that purpose. 
+
+Example :
 
 ```yml
 postfixadmin:
